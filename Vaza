@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Victory Rothschild – 12-in-1 Business System</title>
+<style>
+  body { font-family: Arial, sans-serif; margin:0; padding:0; background:#fff; color:#333; }
+  header { background:#0A1F44; color:#F2C94C; text-align:center; padding:40px 20px; }
+  h1 { font-size:28px; margin:0; }
+  h2 { font-size:22px; color:#0A1F44; margin:10px 0; }
+  section { padding:20px; border-bottom:1px solid #ddd; }
+  .service, .passive { margin-bottom:20px; text-align:center; }
+  img { width:80px; height:80px; margin-bottom:10px; }
+  .cta { display:inline-block; background:#F2C94C; color:#0A1F44; padding:12px 20px; text-decoration:none; border-radius:6px; margin-top:10px; }
+  .combo { border:2px solid #F2C94C; padding:20px; text-align:center; margin:20px 0; border-radius:10px; background:#fdf8e4; }
+  footer { background:#0A1F44; color:#F2C94C; text-align:center; padding:20px; }
+  form { display:flex; flex-direction:column; max-width:300px; margin:10px auto; }
+  input, textarea { padding:10px; margin:5px 0; border-radius:6px; border:1px solid #ccc; width:100%; }
+  input[type="submit"] { background:#F2C94C; color:#0A1F44; border:none; cursor:pointer; font-weight:bold; }
+</style>
+</head>
+<body>
+
+<!-- Hero Section -->
+<header>
+  <h1>I Help Businesses Grow Online & Generate Income Automatically</h1>
+  <p>Through websites, social media, content, funnels, ads, and automated systems</p>
+  <a href="mailto:VictoryRothschild@outlook.com" class="cta">Contact Me</a>
+</header>
+
+<!-- High-Ticket Services -->
+<section>
+  <h2>High-Ticket Services</h2>
+
+  <!-- Example service -->
+  <div class="service">
+    <img src="icons/website.png" alt="Website Design Icon">
+    <h3>Website Design – $1,200 / ₦200,000</h3>
+    <a href="mailto:VictoryRothschild@outlook.com" class="cta">Contact Me</a>
+  </div>
+
+  <!-- Repeat other high-ticket services using same format... -->
+</section>
+
+<!-- Passive / Automated Income Streams -->
+<section>
+  <h2>Passive & Automated Income Streams</h2>
+
+  <div class="passive">
+    <img src="icons/blog.png" alt="Blog Icon">
+    <h3>Blog / Google News Integration – $200 / ₦100,000</h3>
+    <p>Create a dynamic blog that pulls trending content from Google News to your site automatically. Keep your audience engaged, generate traffic, and monetize with ads or affiliate links.</p>
+    <!-- Email opt-in -->
+    <form action="mailto:VictoryRothschild@outlook.com" method="post" enctype="text/plain">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Message"></textarea>
+      <input type="submit" value="Contact Me">
+    </form>
+  </div>
+
+  <div class="passive">
+    <img src="icons/video.png" alt="Video Generation Icon">
+    <h3>Video Generation for YouTube & Social Media – $150 / ₦75,000</h3>
+    <p>Automatically convert your blog posts or content into short videos for YouTube, Instagram, and TikTok. Increase reach, engagement, and traffic to your website effortlessly.</p>
+    <form action="mailto:VictoryRothschild@outlook.com" method="post" enctype="text/plain">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Message"></textarea>
+      <input type="submit" value="Contact Me">
+    </form>
+  </div>
+
+  <div class="passive">
+    <img src="icons/forum.png" alt="Forum Icon">
+    <h3>Forum for Like-Minded Discussions – $100 / ₦50,000</h3>
+    <p>Create a forum where your audience can discuss ideas, share tips, and connect with others. Build engagement, increase return visitors, and position your brand as an authority.</p>
+    <form action="mailto:VictoryRothschild@outlook.com" method="post" enctype="text/plain">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Message"></textarea>
+      <input type="submit" value="Contact Me">
+    </form>
+  </div>
+
+  <div class="passive">
+    <img src="icons/adsense.png" alt="Adsense Icon">
+    <h3>Google Adsense Monetization – $0 setup</h3>
+    <p>Integrate Google Adsense to display ads on your website automatically. Generate passive income from your traffic without extra effort.</p>
+    <form action="mailto:VictoryRothschild@outlook.com" method="post" enctype="text/plain">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Message"></textarea>
+      <input type="submit" value="Contact Me">
+    </form>
+  </div>
+
+  <div class="passive">
+    <img src="icons/affiliate.png" alt="Affiliate Icon">
+    <h3>Affiliate Links / Sponsorship – $50–$500</h3>
+    <p>Monetize your website by including affiliate products or sponsored content. Earn commissions automatically when visitors purchase through your links.</p>
+    <form action="mailto:VictoryRothschild@outlook.com" method="post" enctype="text/plain">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Message"></textarea>
+      <input type="submit" value="Contact Me">
+    </form>
+  </div>
+</section>
+
+<!-- Combo Package -->
+<section class="combo">
+  <h2>Full 12-in-1 Business & Income System</h2>
+  <p>Get all 7 high-ticket services + 5 passive/automated income streams in one complete package.</p>
+  <p><strong>Price: $3,500 / ₦600,000</strong></p>
+  <a href="mailto:VictoryRothschild@outlook.com" class="cta">Contact Me</a>
+</section>
+
+<!-- About / Proof -->
+<section>
+  <h2>About Victory Rothschild</h2>
+  <p>I use the same systems I provide for my own growth and income. Years of experience helping small businesses grow online. Testimonials: “Victory’s system helped my business attract more clients in 30 days!”</p>
+</section>
+
+<!-- Contact -->
+<footer>
+  <h2>Contact Me</h2>
+  <p>Email: <a href="mailto:VictoryRothschild@outlook.com" style="color:#F2C94C;">VictoryRothschild@outlook.com</a></p>
+</footer>
+
+</body>
+</html>
